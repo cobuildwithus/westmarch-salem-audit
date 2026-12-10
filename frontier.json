@@ -1,0 +1,12 @@
+{
+  "slug": "salem-audit",
+  "nodeId": "salem-audit",
+  "title": "Salem spending audit",
+  "shortLabel": "Salem audit",
+  "question": "Where does Salem's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-salem-audit",
+  "benchmarkToolsSha": null
+}
